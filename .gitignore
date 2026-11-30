@@ -1,0 +1,6 @@
+# Never commit secrets or the local database
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.coverage
